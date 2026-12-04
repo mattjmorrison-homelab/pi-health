@@ -4,6 +4,7 @@ metadata:
   name: pi-health
   annotations:
     github.com/project-slug: mattjmorrison-homelab/pi-health
+    backstage.io/adr-location: docs/adr
 spec:
   type: service
   owner: mattjmorrison-homelab
